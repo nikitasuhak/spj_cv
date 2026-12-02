@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1010302",
+    "question": "K čomu dochádzalo v dôsledku zväčšovania Prahy ?",
+    "reference_answers": [
+      "k zániku niektorých druhov rastlín a živočíchov"
+    ],
+    "reference_title": "Okrouhlík (prírodná pamiatka)"
+  },
+  {
+    "id": "1010257",
+    "question": "Čo bolo kulisou pre demonštráciu fašistickej moci v Taliansku ?",
+    "reference_answers": [
+      "Kulisou pre demonštráciu fašistickej moci v Taliansku bol hlavne Rím"
+    ],
+    "reference_title": "Nacistická architektúra"
+  },
+  {
+    "id": "1009379",
+    "question": "Aký pretlak udržuje zariadenie Airesearch v kabíne stíhačky Lockheed F-104 Starfighter ?",
+    "reference_answers": [
+      "0,046 kPa"
+    ],
+    "reference_title": "Lockheed F-104 Starfighter"
+  },
+  {
+    "id": "1009436",
+    "question": "Kedy vzniklo divadlo ?",
+    "reference_answers": [
+      "12. mája 1982"
+    ],
+    "reference_title": "Štúdio L+S"
+  },
+  {
+    "id": "1000942",
+    "question": "Na základe čoho odôvodňovalo pracovnou povinnosťou presídlenie Maďarov do Česka ?",
+    "reference_answers": [
+      "dekrétu prezidenta republiky"
+    ],
+    "reference_title": "Presídlenie Maďarov do Čiech"
+  }
+]

@@ -1,0 +1,331 @@
+{
+  "question_dataset": "TUKE-DeutscheTelekom/skquad",
+  "question_split": "validation",
+  "corpus": "wikimedia/wikipedia",
+  "corpus_configuration": "20231101.sk",
+  "bm25_article_count": 242234,
+  "bm25_top_k": 3,
+  "rag_candidate_scope": "BM25 top documents for each question",
+  "rag_top_k": 3,
+  "chunk_size_words": 150,
+  "overlap_words": 30,
+  "embedding_model": "bge-m3",
+  "generative_model": "qwen2.5:3b",
+  "results": [
+    {
+      "question_id": "1010302",
+      "question": "K čomu dochádzalo v dôsledku zväčšovania Prahy ?",
+      "reference_answers": [
+        "k zániku niektorých druhov rastlín a živočíchov"
+      ],
+      "reference_title": "Okrouhlík (prírodná pamiatka)",
+      "bm25_reference_title_rank": null,
+      "bm25_documents": [
+        {
+          "id": "478761",
+          "title": "Židovskí utečenci",
+          "url": "https://sk.wikipedia.org/wiki/%C5%BDidovsk%C3%AD%20ute%C4%8Denci",
+          "bm25_score": 16.27996072468325
+        },
+        {
+          "id": "698572",
+          "title": "Karel Köcher",
+          "url": "https://sk.wikipedia.org/wiki/Karel%20K%C3%B6cher",
+          "bm25_score": 15.835747663448823
+        },
+        {
+          "id": "100317",
+          "title": "Rast organizmu",
+          "url": "https://sk.wikipedia.org/wiki/Rast%20organizmu",
+          "bm25_score": 15.254326929993798
+        }
+      ],
+      "rag_chunks": [
+        {
+          "chunk_id": "698572:4",
+          "document_id": "698572",
+          "title": "Karel Köcher",
+          "url": "https://sk.wikipedia.org/wiki/Karel%20K%C3%B6cher",
+          "first_word": 361,
+          "last_word": 510,
+          "text": "sa usadili v New Yorku a v roku 1971 získali americké občianstvo. Prvý kontakt so CIA V rodnom Česko-Slovensku medzitým dochádzalo k rozsiahlym čistkám personálu v ŠtB v dôsledku normalizácie. Kvôli tejto príčine kontakt medzi Köcherom a jeho nadriadenými v Prahe výrazne ochabol, až takmer úplne vyschol. V tomto období izolácie sa Köcher rozhodol kontaktovať FBI, pričom bol rozhodnutý vyzradiť pôvod svojej tajnej misie v Spojených štátoch a prejavil ochotu slúžiť ako dvojitý agent pre Američanov. Spravodajská služba FBI, ktorá sa sústredila na domáci zločin a nie na zahraničnú špionáž, Köcherove služby odmietla. V novembri 1972 prešiel testom na detektore lži a obdržal pracovnú ponuku od CIA. O svojom úspechu informoval Prahu, s ktorou obnovil pravidelný kontakt. V CIA zastával pozíciu prekladateľa a analytika. Rukami mu prechádzalo kvantum prísne tajných dokumentov, ktoré posúval ŠtB, cez ktorú spravodajské informácie putovali ďalej do Moskvy ku KGB. Práve vďaka Köcherovej podvratnej aktivite vyšlo",
+          "similarity": 0.3742629289627075
+        },
+        {
+          "chunk_id": "478761:1",
+          "document_id": "478761",
+          "title": "Židovskí utečenci",
+          "url": "https://sk.wikipedia.org/wiki/%C5%BDidovsk%C3%AD%20ute%C4%8Denci",
+          "first_word": 1,
+          "last_word": 150,
+          "text": "Židovskí utečenci sú Židia, ktorí boli nútení opustiť svoje bydlisko v dôsledku prenasledovania z dôvodu svojej etnickej či náboženskej príslušnosti. K tomu často dochádzalo v dôsledku antisemitizmu – druhu xenofóbie a ideologického nepriateľstva voči Židom, ako etnickej či náboženskej skupine. Medzi udalosti, pri ktorých došlo k najväčším pohybom židovských utečencov patrí vyhnanie Židov z Palestíny Rimanmi v rokoch 70 a 130, prenasledovanie Židov zo strany katolíckej cirkvi v stredovekej Európe (napríklad vyhnanie Židov zo Španielska v roku 1492), pogromy v pásme osídlenia Ruskej ríše, masové vyháňanie a vraždenie nacistami počas holokaustu (30. a 40. roky 20. storočia) a prenasledovanie Židov v arabských krajinách, vedúce k židovskému exodu z arabských krajín (40. až 70. roky 20. storočia). Túžba Židov získať útočisko bola jedným z impulzov pre vznik sionistického hnutia a založenia štátu Izrael. Pozri aj Konferencia v Évian Židovská diaspora Externé odkazy Association of Jewish Refugees Zionism and Israel – Jewish",
+          "similarity": 0.36076751351356506
+        },
+        {
+          "chunk_id": "698572:9",
+          "document_id": "698572",
+          "title": "Karel Köcher",
+          "url": "https://sk.wikipedia.org/wiki/Karel%20K%C3%B6cher",
+          "first_word": 961,
+          "last_word": 1042,
+          "text": "jej zamestnávatelia upovedomení o jej minulosti v USA, kvôli čomu s ňou ukončili spoluprácu. Köcher istý čas pracoval aj v Prognostickom ústave po boku budúcich prezidentov Česka Václava Klausa a Miloša Zemana. Po odchode do dôchodku sa stiahol do úzadia svojej vily v Dolních Břežanoch u Prahy, kde žije dodnes. Referencie Literatúra Osobnosti z Bratislavy Agenti ŠtB Agenti KGB Sovietski špióni Agenti CIA České osobnosti židovského pôvodu Absolventi Matematicko-fyzikálnej fakulty Karlovej univerzity Absolventi Filozofickej fakulty Karlovej univerzity Členovia KSČ/KSS Absolventi Kolumbijskej univerzity",
+          "similarity": 0.3566499650478363
+        }
+      ],
+      "rag_answer": "V poskytnutom kontexte nie je dostatok informácií.",
+      "llm_only_answer": "V dôsledku zväčšovania Prahy dochádzalo k zvýšenému nákladu na obnovu a obnovovanie oblastí, kde sa zväčšovala. Tieto oblasti boli obvykle staršie a menšie domácnosti, ktoré museli byť obnovené alebo obnovené, aby sa splnila nová oblast."
+    },
+    {
+      "question_id": "1010257",
+      "question": "Čo bolo kulisou pre demonštráciu fašistickej moci v Taliansku ?",
+      "reference_answers": [
+        "Kulisou pre demonštráciu fašistickej moci v Taliansku bol hlavne Rím"
+      ],
+      "reference_title": "Nacistická architektúra",
+      "bm25_reference_title_rank": 1,
+      "bm25_documents": [
+        {
+          "id": "194584",
+          "title": "Nacistická architektúra",
+          "url": "https://sk.wikipedia.org/wiki/Nacistick%C3%A1%20architekt%C3%BAra",
+          "bm25_score": 33.14268081950796
+        },
+        {
+          "id": "266040",
+          "title": "Roky olova v Taliansku",
+          "url": "https://sk.wikipedia.org/wiki/Roky%20olova%20v%20Taliansku",
+          "bm25_score": 18.64291807065094
+        },
+        {
+          "id": "97344",
+          "title": "Neofašizmus",
+          "url": "https://sk.wikipedia.org/wiki/Neofa%C5%A1izmus",
+          "bm25_score": 17.624714023849744
+        }
+      ],
+      "rag_chunks": [
+        {
+          "chunk_id": "266040:3",
+          "document_id": "266040",
+          "title": "Roky olova v Taliansku",
+          "url": "https://sk.wikipedia.org/wiki/Roky%20olova%20v%20Taliansku",
+          "first_word": 241,
+          "last_word": 390,
+          "text": "pri ktorom zahynulo 17 ľudí a z ktorého boli spočiatku obviňované ľavicové organizácie. Hoci o ich vine neboli v podstate žiadne dôkazy, polícia proti nim spustila vlnu silných represálii, čo však len viedlo k väčšej radikalizácii mládeže a napr. ku vzniku Červených brigád. Hoci neskôr bolo obvinených z útoku viacero iných ľudí hlavne z ultrapravicového spektra, dodnes nie je jasné, kto za útokmi naozaj stál. Ďalšími významnými udalosťami bolo odhalenie pokusov o neofašistický prevrat v Taliansku z rokov 1970 a 1974, násilné demonštrácie v Pise z mája 1973 (1 mŕtvy), viacero vrážd a bombových útokov na policajtov a policajné stanice z rokov 1972-1973 (celkovo 8 mŕtvych), bombový útok na anti-fašistickú demonštráciu v Brescii z 28. mája 1974 (8 mŕtvych), bombový útok na vlak Italicus z 4. augusta 1974 (12 mŕtvych), či únos a vražda významného kresťanskodemokratického politika Alda Mora v máji 1978. Násile vyvrcholilo 2. augusta 1980, keď silná bomba",
+          "similarity": 0.569970965385437
+        },
+        {
+          "chunk_id": "194584:3",
+          "document_id": "194584",
+          "title": "Nacistická architektúra",
+          "url": "https://sk.wikipedia.org/wiki/Nacistick%C3%A1%20architekt%C3%BAra",
+          "first_word": 241,
+          "last_word": 390,
+          "text": "Rujana, Nemecko - 1936/1939, nedokončený Fašistická architektúra v Taliansku V Taliansku nebola architektúra moderny zo strany vlády potlačovaná. Talianski architekti totiž rozhodli nezabúdať vo svojej tvorbe na slávu minulosti, ale zároveň rozvíjať nové postupy. To umožnilo rozvoj osobitého štýlu, ktorý odsudzoval eklektizmus tradičného štýlu aj antihistorický postoj modernizmu. Určujúce slovo v architektúre v tej dobe v Taliansku malo zoskupenie architektov pod názvom „Gruppo 7“ založená roku 1927. Mussoliniho poradcom pre architektúru bol Marcello Piacentini. Hlavné princípy Kulisou pre demonštráciu fašistickej moci v Taliansku bol hlavne Rím a preto bola veľká pozornosť venovaná prestavbám na zvýraznenie monumentálnych stavieb minulosti. Nová architektúra inšpirovaná neoklasicizmom bola prostá a mala symbolizovať pokojný život pod vládou fašizmu a syntézu sedliackej a vojenskej cti, pripomínajúc rímsku tradíciu. Modernistická architektúra dokázala skĺbiť historizujúcu formu s využitím moderných materiálov a postupov čoho dobrým príkladom je fabrika spoločnosti Fiat v Turíne. Objavujú sa však aj vyslovene modernistické stavby s",
+          "similarity": 0.5528494119644165
+        },
+        {
+          "chunk_id": "266040:2",
+          "document_id": "266040",
+          "title": "Roky olova v Taliansku",
+          "url": "https://sk.wikipedia.org/wiki/Roky%20olova%20v%20Taliansku",
+          "first_word": 121,
+          "last_word": 270,
+          "text": "v duchu Studenej vojny sa obávali, že by mohla Taliansko priviesť do tábora socialistických krajín. Všeobecné spoločensko-politické napätie viedlo na konci 60. tych rokov k mnohým študentským nepokojom a vyvrcholilo zastrelením policajta Antonia Annarumma a následným bombovým útokom na Piazza Fontana v Miláne v roku 1969 a odštartovalo obdobie známe ako Roky olova (t. j. nábojov) . Názov je odvodený z vlny prestreliek a bombových útokov, ktoré sa vznietili po spomínaných udalostiach z r. 1969. Na tomto násilí sa podielalo viacero ľavicových (Červené brigády, či Lotta Continua) aj pravicových (napr. Ordine Nuovo, či NAR) extrémistických organizácii, no aj mafia a tajné služby. Medzi najdôležitejšie udalosti z tohto obdobia patrí spomínaný \"spúšťací\" bombový útok na Piazza Fontana z 12. decembra 1969, pri ktorom zahynulo 17 ľudí a z ktorého boli spočiatku obviňované ľavicové organizácie. Hoci o ich vine neboli v podstate žiadne dôkazy, polícia proti nim spustila vlnu silných represálii, čo",
+          "similarity": 0.5512427687644958
+        }
+      ],
+      "rag_answer": "Kulisou pre demonštráciu fašistickej moci v Taliansku bola hlavne Rím.",
+      "llm_only_answer": "Kulisou pre demonštráciu fašistickej moci bolo vytvorenie škádliacej atmosféry a zneužívanie obyvateľov."
+    },
+    {
+      "question_id": "1009379",
+      "question": "Aký pretlak udržuje zariadenie Airesearch v kabíne stíhačky Lockheed F-104 Starfighter ?",
+      "reference_answers": [
+        "0,046 kPa"
+      ],
+      "reference_title": "Lockheed F-104 Starfighter",
+      "bm25_reference_title_rank": 2,
+      "bm25_documents": [
+        {
+          "id": "331812",
+          "title": "General Electric J79",
+          "url": "https://sk.wikipedia.org/wiki/General%20Electric%20J79",
+          "bm25_score": 33.23905632314684
+        },
+        {
+          "id": "336814",
+          "title": "Lockheed F-104 Starfighter",
+          "url": "https://sk.wikipedia.org/wiki/Lockheed%20F-104%20Starfighter",
+          "bm25_score": 33.0093576991402
+        },
+        {
+          "id": "384941",
+          "title": "AIM-9 Sidewinder",
+          "url": "https://sk.wikipedia.org/wiki/AIM-9%20Sidewinder",
+          "bm25_score": 29.57274353452689
+        }
+      ],
+      "rag_chunks": [
+        {
+          "chunk_id": "336814:8",
+          "document_id": "336814",
+          "title": "Lockheed F-104 Starfighter",
+          "url": "https://sk.wikipedia.org/wiki/Lockheed%20F-104%20Starfighter",
+          "first_word": 841,
+          "last_word": 990,
+          "text": "motor J79-GE-11A je vybavený 17-stupňovým axiálnym kompresorom a 3-stupňovou axiálnou turbínou. Desať plameňcov spaľovacej komory uzatvára kruhový plášť. Komora prídavného spaľovania je zakončená výstupnou tryskou s plynule meniteľným prierezom. Suchá hmotnosť motora je 1 619 kg pri dĺžke 5 283 mm a max. priemere 973 mm. Palivový systém je pretlakový, pozostáva zo skupiny piatich trupových nádrží s celkovým obsahom 3 392 litrov a pri diaľkových preletoch ešte z nádrže s obsahom 462 litrov, ktorá sa upevňuje na miesto vymontovaného kanónu a jeho príslušenstva. Na konce krídel sa zavesujú prídavné nádrže po 645 litrov, zatiaľ čo dve prídavné nádrže pod krídlami pojmú po 740 litrov paliva JP-4 alebo JP-5. Olejová inštalácia pracuje s 15 litrami oleja. Systémy: Zariadenie Airesearch udržuje vo vetranej a vykurovanej kabíne v závislosti od výšky letu pretlak 0,046 kPa. Dva nezávislé hydraulické systémy pracujú tlakom 27,99 kPa. Systém číslo 1 ovláda jednu polovicu stabilizátora, smerovku, krídelká cez",
+          "similarity": 0.5795895457267761
+        },
+        {
+          "chunk_id": "336814:1",
+          "document_id": "336814",
+          "title": "Lockheed F-104 Starfighter",
+          "url": "https://sk.wikipedia.org/wiki/Lockheed%20F-104%20Starfighter",
+          "first_word": 1,
+          "last_word": 150,
+          "text": "Lockheed F-104 Starfighter je americké jednomotorové nadzvukové stíhacie lietadlo na vybojovanie vzdušnej nadvlády používané americkým letectvom v rokoch 1958 až 1969, a potom jednotkami Národnej leteckej gardy až do ich vyradenia v roku 1975. Lietadlo bolo vyrábané aj v licencii v ďalších krajinách. Stroje sa stali známe hlavne kvôli početným nehodám. Vznik a vývoj V roku 1951 americký konštruktér Clarence „Kelly“ Johnson diskutoval o problémoch súčasných stíhacích lietadiel so stíhacími pilotmi bojujúcimi v Kórei. Americkí letci po skúsenostiach v bojoch so sovietskymi MiGmi-15 navrhovali menšie a jednoduchšie lietadlo s vysokými výkonmi. Firma Lockheed začala s vývojom stroja, ktorý by dosahoval maximálnu rýchlosť 2 Machy a dostup 15 000 m v roku 1952. V marci 1953 si letectvo objednalo dva prototypy. Jednalo sa o stroj veľmi aerodynamického tvaru, ktorý súčasníci prirovnávali k strele s krátkymi krídlami a chvostovými plochami tvaru T. Prvý stroj, XF-104, vzlietol 4. marca 1954, no stroje s",
+          "similarity": 0.5760618448257446
+        },
+        {
+          "chunk_id": "336814:7",
+          "document_id": "336814",
+          "title": "Lockheed F-104 Starfighter",
+          "url": "https://sk.wikipedia.org/wiki/Lockheed%20F-104%20Starfighter",
+          "first_word": 721,
+          "last_word": 870,
+          "text": "pozostávajú z plávajúcej vodorovnej chvostovej plochy s plochou 4,48 m² a výchylkou smerom nahor +5°, nadol -17° a zvislej chvostovej plochy, ktorá má plošný rozmer 3,50 m². Smerovka s plochou 0,52 m² je ovládaná rovnako ako stabilizátor hydraulickým systémom Bertea. Pristávacie zariadenie tvorí dopredu zatiahnuteľný predný podvozok (u lietadiel TF-104G sa predný podvozok zaťahuje dozadu) s kolesom s rozmermi 457 × 140 mm a hlavný podvozok s kolesami s rozmermi 660 × 203 mm. Pneumatiky Goodrich Typ VIII hlavného podvozku sa plnia tlakom 1,62 kPa (12,16 kg/km²), hydraulické diskové brzdy Bendix doplňuje protišmykové zariadenie Goodyear. Hlavný podvozok sa zaťahuje dovnútra trupu dopredu. Tlmiče H. M. Loud sú patentom Dowty. Rozchod je 2,71 m a rázvor 4,59 m. Motorová skupina: Turbokompresorový motor J79-GE-11A je vybavený 17-stupňovým axiálnym kompresorom a 3-stupňovou axiálnou turbínou. Desať plameňcov spaľovacej komory uzatvára kruhový plášť. Komora prídavného spaľovania je zakončená výstupnou tryskou s plynule meniteľným prierezom. Suchá",
+          "similarity": 0.5660520792007446
+        }
+      ],
+      "rag_answer": "Zariadenie Airesearch udržuje vo vetranej a vykurovanej kabíne v závislosti od výšky letu pretlak 0,046 kPa. V hranatých zátvorkoch uvedené je úryvok [336814:8].",
+      "llm_only_answer": "Pretlak udržuje zariadenie Airesearch v kabince stíhačky Lockheed F-104 Starfighter v hornom rozsahu, blízko 5 psi (padesát psi) alebo viac."
+    },
+    {
+      "question_id": "1009436",
+      "question": "Kedy vzniklo divadlo ?",
+      "reference_answers": [
+        "12. mája 1982"
+      ],
+      "reference_title": "Štúdio L+S",
+      "bm25_reference_title_rank": null,
+      "bm25_documents": [
+        {
+          "id": "503334",
+          "title": "Divadlo ABC",
+          "url": "https://sk.wikipedia.org/wiki/Divadlo%20ABC",
+          "bm25_score": 18.67337945286393
+        },
+        {
+          "id": "117376",
+          "title": "Grécke divadlo",
+          "url": "https://sk.wikipedia.org/wiki/Gr%C3%A9cke%20divadlo",
+          "bm25_score": 16.547683123615187
+        },
+        {
+          "id": "223716",
+          "title": "Staromestské divadlo",
+          "url": "https://sk.wikipedia.org/wiki/Staromestsk%C3%A9%20divadlo",
+          "bm25_score": 15.757101605802545
+        }
+      ],
+      "rag_chunks": [
+        {
+          "chunk_id": "117376:1",
+          "document_id": "117376",
+          "title": "Grécke divadlo",
+          "url": "https://sk.wikipedia.org/wiki/Gr%C3%A9cke%20divadlo",
+          "first_word": 1,
+          "last_word": 150,
+          "text": "Grécke divadlo je antické grécke divadlo a novodobé grécke divadlo. Antické grécke divadlo Divadlo (dráma) vzniklo v Grécku v súvislosti s kultovými oslavami boha Dionýza, ktoré sa postupne premenili na každoročné oslavy s predstaveniami tragédií a komédií v podobe súťaže. V Gréckej dráme bola najviac zastúpená tragédia a komédia. Tragédia sa vyvinula z dithyrambu. Medzi najznámejších tvorcov tragédie patrili: Aischylos, Euripides a Sofokles. Komédia sa vyvinula z improvizovaných falických piesní kommos. Medzi najznámejších tvorcov starej atickej komédie patril Aristofanes, novej atickej komédie Menandros. Hrávalo sa v prírodných divadlách (theátron) na návrší. Samotný divadelný priestor malo časti: budova (skéné), proscénium, orchestre a polkruhovité stupňovité hľadisko. Prvé kamenné divadlo stálo v Aténach, ďalšie vznikli v Epidaure a Efeze. Spočiatku hrali len dvaja herci, Sofokles zaviedol tretieho. Ženské roly hrali muži. Hralo sa v slávnostných kostýmoch s maskami. Novodobé grécke divadlo Vzniklo pod vplyvom tureckej kultúry. Prvé novogrécke divadlo vzniklo v Aténach v",
+          "similarity": 0.6522387862205505
+        },
+        {
+          "chunk_id": "117376:2",
+          "document_id": "117376",
+          "title": "Grécke divadlo",
+          "url": "https://sk.wikipedia.org/wiki/Gr%C3%A9cke%20divadlo",
+          "first_word": 121,
+          "last_word": 191,
+          "text": "herci, Sofokles zaviedol tretieho. Ženské roly hrali muži. Hralo sa v slávnostných kostýmoch s maskami. Novodobé grécke divadlo Vzniklo pod vplyvom tureckej kultúry. Prvé novogrécke divadlo vzniklo v Aténach v roku 1839 a spôsobilo rozvoj gréckej dramatiky. Ďalším medzníkom bol vznik Novej scény a Gréckeho kráľovského divadla v Aténach. Po druhej svetovej vojne bola snaha rekonštruovať klasickú antickú drámu v amfiteátroch. Významní súčasní dramatici sú N. Kazantzakis a J. S. Kambanellis.",
+          "similarity": 0.6072006821632385
+        },
+        {
+          "chunk_id": "503334:1",
+          "document_id": "503334",
+          "title": "Divadlo ABC",
+          "url": "https://sk.wikipedia.org/wiki/Divadlo%20ABC",
+          "first_word": 1,
+          "last_word": 140,
+          "text": "Divadlo ABC je činoherné divadlo patriace pod Městská divadla pražská. Nachádza sa v Prahe 1 na Novom Meste v Paláci U Nováků. Prakticky vzniklo v roku 1929, kedy v divadelnom sále tohto paláca začalo pôsobiť Osvobozené divadlo, ktoré tu však roku 1938 bolo donútené činnosť ukončiť. Po roku 1955 tu ONV Prahy 1 zriadil Divadlo satiry, ktorého riaditeľom bol do roku 1961 Jan Werich, ktorý sa pokúšal o nadviazanie na predvojnovú tradíciu Osvobozeného divadla. Politické dôvody viedli v roku 1958 k premenovaniu na Divadlo ABC, tento názov si ponechalo dodnes. Roku 1962 bolo začlenené pod Městská divadla pražská, do ktorého patrilo tiež Divadlo Komedie a od roku 1974 aj Rokoko (dodnes). Pozri aj Městská divadla pražská Divadlo Rokoko Iné projekty Externé odkazy Divadlo ABC na oficiálnych stránkach Městských divadel pražských TACE – heslo v databáze TACE Zdroj Divadlá v Prahe",
+          "similarity": 0.5281084179878235
+        }
+      ],
+      "rag_answer": "V úryvku [117376:1] povie, že antické grécke divadlo vzniklo v Grécku v súvislosti s kultovými oslavami boha Dionýza. V novodobom gréckom divadle vzniklo pod vplyvom tureckej kultúry a v roku 1839 v Aténach. Výsledok: Divadlo vzniklo v roku 1839.",
+      "llm_only_answer": "Divadlo vzniklo dříve než 11. století, kdy bylo uvedeno v řecky. V České republice se ale pravděpodobně objevilo první divadlo v roce 1780."
+    },
+    {
+      "question_id": "1000942",
+      "question": "Na základe čoho odôvodňovalo pracovnou povinnosťou presídlenie Maďarov do Česka ?",
+      "reference_answers": [
+        "dekrétu prezidenta republiky"
+      ],
+      "reference_title": "Presídlenie Maďarov do Čiech",
+      "bm25_reference_title_rank": 1,
+      "bm25_documents": [
+        {
+          "id": "532176",
+          "title": "Presídlenie Maďarov do Čiech",
+          "url": "https://sk.wikipedia.org/wiki/Pres%C3%ADdlenie%20Ma%C4%8Farov%20do%20%C4%8Ciech",
+          "bm25_score": 51.663174565299286
+        },
+        {
+          "id": "36189",
+          "title": "Výmena obyvateľstva medzi Česko-Slovenskom a Maďarskom",
+          "url": "https://sk.wikipedia.org/wiki/V%C3%BDmena%20obyvate%C4%BEstva%20medzi%20%C4%8Cesko-Slovenskom%20a%20Ma%C4%8Farskom",
+          "bm25_score": 18.293680601716765
+        },
+        {
+          "id": "579799",
+          "title": "Povodie Moravy",
+          "url": "https://sk.wikipedia.org/wiki/Povodie%20Moravy",
+          "bm25_score": 16.75208516461787
+        }
+      ],
+      "rag_chunks": [
+        {
+          "chunk_id": "532176:1",
+          "document_id": "532176",
+          "title": "Presídlenie Maďarov do Čiech",
+          "url": "https://sk.wikipedia.org/wiki/Pres%C3%ADdlenie%20Ma%C4%8Farov%20do%20%C4%8Ciech",
+          "first_word": 1,
+          "last_word": 150,
+          "text": "Presídlenie Maďarov do Čiech bolo súčasťou povojnových perzekúcií maďarskej menšiny. Česko-slovenskí predstavitelia, vzhľadom na predchádzajúcu ofenzívnu iredentistickú politiku Maďarska, vnímali prítomnosť maďarskej menšiny ako trvalú hrozbu pre mier a stabilitu štátu. Po neúspešných pokusoch dosiahnuť jej jednostranné vysídlenie podľa vzoru Nemcov sa ťažiskom riešenia maďarskej otázky stali výmena obyvateľstva s Maďarskom, reslovakizácia a nútené presídľovanie v rámci štátu. Tieto opatrenia mali znížiť koncentrácie maďarskej menšiny na južnom Slovensku, rozptýliť ju po republike a pripraviť tak podmienky pre jej asimiláciu. Veľmi dôležitým motívom pre presídľovanie bol aj nedostatok pracovnej sily po vysídlení Nemcov. Maďari však neboli presídľovaní výhradne do českého pohraničia, ale aj do centrálnych okresov. Prvá vlna presídľovania prebehla od septembra do decembra 1945, keď bolo do Česka deportovaných 9 247 Maďarov. Akcia bola pomerne rýchlo zastavená, nakoľko sa Česko-Slovensko v tomto čase sústredilo uzavretie dohody o výmene obyvateľstva. Od júla do augusta 1946 Česko-Slovensko organizovalo nábor pracovných síl do",
+          "similarity": 0.6514835953712463
+        },
+        {
+          "chunk_id": "532176:2",
+          "document_id": "532176",
+          "title": "Presídlenie Maďarov do Čiech",
+          "url": "https://sk.wikipedia.org/wiki/Pres%C3%ADdlenie%20Ma%C4%8Farov%20do%20%C4%8Ciech",
+          "first_word": 121,
+          "last_word": 270,
+          "text": "247 Maďarov. Akcia bola pomerne rýchlo zastavená, nakoľko sa Česko-Slovensko v tomto čase sústredilo uzavretie dohody o výmene obyvateľstva. Od júla do augusta 1946 Česko-Slovensko organizovalo nábor pracovných síl do Česka na dobrovoľnom základe pod heslom Pomoc Slovenska českým krajinám pri poľnohospodárskych prácach, na ktorom sa maďarská menšina zúčastnila v minimálnej miere. Po neúspechu akcie medzi maďarským obyvateľstvom a v súvislosti s mierovou konferenciou v Paríži, ktorá odmietla revizionistické nároky Maďarska ako aj jednostranný transfer maďarského obyvateľstva, sa česko-slovenské orgány rozhodli využiť nútený odsun. Hlavná fáza odsunu do Česka sa uskutočnila medzi novembrom 1946 až februárom 1947, keď bolo presídlených 41 666 osôb maďarskej národnosti. Česko-Slovensko akciu odôvodňovalo pracovnou povinnosťou na základe dekrétu prezidenta republiky č. 88/1945 Zb., viaceré ustanovenia dekrétu však nedodržiavalo. Odsun mal formu násilných deportácií za účasti bezpečnostných orgánov štátu. Vzhľadom na to, že boli deportované celé rodiny vrátane žien a detí, bola celá akcia značne nehumánna",
+          "similarity": 0.6199741363525391
+        },
+        {
+          "chunk_id": "36189:1",
+          "document_id": "36189",
+          "title": "Výmena obyvateľstva medzi Česko-Slovenskom a Maďarskom",
+          "url": "https://sk.wikipedia.org/wiki/V%C3%BDmena%20obyvate%C4%BEstva%20medzi%20%C4%8Cesko-Slovenskom%20a%20Ma%C4%8Farskom",
+          "first_word": 1,
+          "last_word": 150,
+          "text": "Výmena obyvateľstva medzi Česko-Slovenskom a Maďarskom bola povojnová obojstranná migrácia obyvateľstva na základe vzájomnej dohody medzi oboma štátmi. Primárnym zámerom česko-slovenských predstaviteľov bolo vysídlenie čo najväčšieho počtu Maďarov a budovanie národného štátu Čechov a Slovákov bez neslovanských menšín. Po tom, čo sa česko-slovenskej diplomacii nepodarilo presadiť jednostranné vysídlenie Maďarov podľa vzoru nemeckej menšiny, mala byť vzájomná výmena optimálnym riešením. Rokovania o výmene začali v decembri 1945 a dohoda bola podpísaná vo februári 1946. Do konca roku 1948, pred, počas aj po platnosti dohody sa v rámci nej ale aj mimo nej vysťahovalo 89 660 Maďarov zo Slovenska a približne 72 000 Slovákov z Maďarska. Dohoda aj samotná výmena boli vnímané kontroverzne a to najmä pre rôzne podmienky v oboch zmluvných krajinách. Prečo sa výmena stala kontroverznou Z českého pohľadu možno považovať sudetských Nemcov počas prvej ČSR, za tzv. piatu kolónu - ich lojalita k hitlerovskému Nemecku výrazne pomohla k strate",
+          "similarity": 0.5720881819725037
+        }
+      ],
+      "rag_answer": "Výmena obyvateľstva medzi Česko-Slovenskom a Maďarskom odôvodňovala pracovnou povinnosťou na základe dekrétu prezidenta republiky č. 88/1945 Zb.",
+      "llm_only_answer": "Odôvodňovalo se to z hľadania vhodnej pracovnej miestnosti pre presídlených Maďarov."
+    }
+  ]
+}
